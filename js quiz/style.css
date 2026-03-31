@@ -1,0 +1,482 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat";
+    background-color: #BDE0FE;
+    font-size: 14px;
+    background-image: url('img/Component 7.png'), url('img/Component 6.png');
+    background-size: 50%, 30%;
+    background-position: left center, right bottom;
+    background-repeat: no-repeat, no-repeat;
+    height: 20%;
+}
+header{
+    width: 100%;
+    height: 80px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+}
+@media (max-width: 460px) {
+    header{
+        position: static;
+    }
+}
+nav {
+    width: 90%;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+nav ul li a:hover{
+    color: #A2D2FF;
+}
+#navButton{
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+@media (max-width: 480px) {
+    #navButton{
+        flex-direction: row;
+        gap: 5px;
+        margin: 10px 0;
+    }
+}
+#logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #A2D2FF;
+    text-decoration: none;
+}
+#signIn, #signUp{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    min-width: 100px;
+    text-align: center;
+}
+#signIn{
+    background-color: #A2D2FF;
+    color: #fff;
+}
+#signIn:hover{
+    background-color: #1b619f;
+}
+#signUp{
+    background-color: #FFFFFF;
+    color: #A2D2FF;
+    border: 1px solid #A2D2FF;
+}
+#signUp:hover{
+    background-color: #A2D2FF;
+    color: #fff;
+}
+#welcomeMessage{
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    font-size: 18px;
+    color: #000000;
+    box-shadow: #dcecff 0px 0px 10px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+@media (max-width: 480px) {
+    #welcomeMessage{
+        font-size: 16px;
+        margin: 10px;
+        padding: 15px;
+    }
+}
+#quizzes {
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+    text-align: center;
+}
+#quizCard{
+    background-color: #ffffffc3;
+    padding: 15px;
+    box-shadow: #dcecff 0px 0px 10px;
+    border-radius: 10px;
+    min-width: 100px;
+    width: 300px;
+    display: grid;
+    align-content: center;
+}
+#quizCard a{
+    text-decoration: none;
+    color: #000000e5;
+    font-size: 14px;
+    font-weight: 700;
+}
+#browse {
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 20px;
+    display: block;
+    margin: 20px auto;
+    width: fit-content;
+}
+#browse a{
+    text-decoration: none;
+    color:#fff;
+    text-align: center;
+}
+#browse:hover{
+    color: #000000;
+    text-align: center;
+}
+footer{
+    background-color:#ffffff90;
+    padding: 50px;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top:auto;
+}
+#footerLinks{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    text-align: left;
+}
+#aboutLink, #contactLink, #policyLink, #termsLink, #cookieLink, #faqsLink{
+    margin: 4px 10px;
+    padding: 0;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+#aboutLink:hover, #contactLink:hover, #policyLink:hover, #termsLink:hover, #cookieLink:hover, #faqsLink:hover{
+    color: #CDB4DB;
+}
+#copyright{
+    margin: 15px 0 0 0;
+    font-size: 14px;
+    color: #666;
+}
+@media (max-width: 768px) {
+    #signIn, #signUp {
+        padding: 8px 16px;
+        font-size: 14px;
+        min-width: 80px;
+    }
+}
+@media (max-width: 480px) {
+    header{
+        height: auto;
+        padding: 10px 0;
+    }
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0;
+    }
+    nav ul li{
+        text-align: center;
+        margin: 0;
+    }
+    #signIn, #signUp{
+        min-width: 70%;
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    #footerLinks{
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+    #aboutLink, #contactLink, #policyLink, #termsLink, #cookieLink, #faqsLink{
+        font-size: 12px;
+        margin: 0;  
+    }
+    #copyright{
+        font-size: 12px;
+    }
+    #signInForm, #signUpForm{
+        margin: 10px;
+    }
+    #signInForm input, #signUpForm input{
+        width: 100%;
+        font-size: 12px;
+    }
+    #signInForm button, #signUpForm button{
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    #aboutSection, #contactSection, #policySection, #termsSection, #cookieSection, #faqsSection{
+        margin: 10px auto;
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+#aboutSection, #contactSection, #policySection, #termsSection, #cookieSection, #faqsSection{
+    background-color: #fff;
+    padding: 5px 20px;
+    margin: 20px auto;
+    box-shadow: #dcecff 0px 0px 10px;
+    border-radius: 10px;
+    width: 80%;
+}
+#or{
+    text-align: center;
+    margin: 10px 0;
+}
+#signInForm, #signUpForm{
+    color: #fff;
+    gap: 15px;
+    max-width: 300px;
+    min-width: 150px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #FFAFCC;
+    border-radius: 10px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#signInForm p, #signUpForm p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+#signInForm input, #signUpForm input, #logOutForm input{
+    padding: 8px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+    width: 90%;
+    max-width: 90%;
+    display: grid;
+}
+#signInForm label, #signUpForm label, #logOutForm label{
+    align-self: flex-start;
+    font-size: 12px;
+}
+#signInForm button,
+#signUpForm button, #logOutForm button{
+    font-family: 'Montserrat', sans-serif;
+    padding: 8px 30px;
+    margin: 10px auto;
+    border: none;
+    border-radius: 15px;
+    background-color: #fff;
+    color: #1E1E1E;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: #66666645 2px 2px 1px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+#logOutForm{
+    color: #fff;
+    gap: 15px;
+    max-width: 300px;
+    min-width: 150px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #BDE0FE;
+    box-shadow: #A2D2FF 0px 0px 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logOutForm p{
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: normal;
+    text-decoration: underline;
+}
+@media (max-width: 480px){
+    #signInForm, #signUpForm{
+        min-width: 60%;
+        max-width: 70%;
+    }
+
+}
+#policyL{
+    color: white;
+    font-weight: 700;
+}
+#passwordInfo{
+    font-size: 12px;
+    color: #333;
+    grid-column: span 2;
+}
+#questionContainer {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto; 
+    box-shadow: #dcecff 0px 0px 10px;
+    border-radius: 10px;
+    max-width: 450px;
+}
+@media (max-width: 480px) {
+    #questionContainer {
+        margin: 10px;
+    }
+}
+@media (max-width: 720px) {
+    #questionContainer {
+        margin: 10px auto; 
+        width: 80%;
+    }
+}
+#answerButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+#nextButton {
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px 30px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 10px;
+    background-color: #A2D2FF;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: #66666645 4px 4px 2px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+#nextButton:hover{
+    background-color: #1b619f;
+}
+#restartButton{
+    display: none;
+    padding: 10px 15px;
+    border: 1px solid #A2D2FF;
+    border-radius: 20px;
+    background-color: #fff;
+    color: #1E1E1E;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+#restartButton:hover{
+    background-color: #A2D2FF;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.btn {
+    padding: 10px 15px;
+    border: 1px solid #A2D2FF;
+    border-radius: 20px;
+    background-color: #fff;
+    color: #1E1E1E;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.btn:hover:not([disabled]) {
+    background-color: #A2D2FF;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+.correct {
+    background-color: #90EE90;
+    border: 1px solid #32CD32;
+    color: #000;
+    box-shadow: 0 2px 5px rgba(50, 205, 50, 0.3);
+}
+.incorrect {
+    background-color: #FF7F7F;
+    border: 1px solid #FF0000;
+    color: #000;
+    box-shadow: 0 2px 5px rgba(255, 0, 0, 0.3); 
+}
+#filterQuizz {
+    margin: 10px auto 10px 20px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #ffffff67;
+    color: #513589;
+}
+.dropdown {
+    position: relative;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border: none;
+    border-radius: 5px;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+    border: none;
+    border-radius: 5px;
+}
+#quizFilter{
+    border: none;
+    border-radius: 5px;
+    background-color: #ffffff67;
+    color: #513589;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.showAnswer{
+    border: none;
+    background-color: #A2D2FF;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 5px;
+}

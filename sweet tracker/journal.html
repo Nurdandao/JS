@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Journal - Treat Tracker</title>
+</head>
+<body>
+    <header>
+        <h2>Sweet Reflections🍬📝</h2>
+            <nav>
+              <ul>
+                <li><a href="journal.html">Main</a></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="summary.html">Summary</a></li>
+              </ul>
+            </nav>
+    </header>
+
+    <main>
+        <div class="intro">
+            <p>Welcome to Treat Tracker—your sweet companion for mindful indulgence! 🍭</p>
+            <p>Here, you can easily log every candy, cookie, and chocolate you enjoy throughout the month.  
+            Stay on top of your treat habits and discover patterns in your snacking.</p>
+            <p>Whether you're cutting back or simply curious, we've got your cravings covered.</p>  
+            <p>Let's make tracking sweets simple, fun, and totally satisfying!</p>
+        </div>
+        <div>
+            <h4>Today's Mood & Motivation</h4>
+            <form id="journalForm">
+                <textarea id="journalEntry" placeholder="Write about your cravings, emotions, or victories..."  required></textarea>
+                <select id="moodSelect">
+                    <option value="😊">Happy</option>
+                    <option value="😐">Neutral</option>
+                    <option value="😔">Sad</option>
+                    <option value="😠">Stressed</option>
+                    <option value="😴">Tired</option>
+                    <option value="💪">Motivated</option>
+                    <option value="🎉">Excited</option>
+                    <option value="😡">Angry</option>
+                </select>
+                <button type="submit">Save Journal</button>
+            </form>
+        </div>
+
+        <div>
+            <h4>Past Entries</h4>
+            <div id="journalLog"></div></div>
+    </main>
+
+    <footer>
+        <p>&copy; Nurdana 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

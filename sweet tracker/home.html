@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Treat Tracker</title>
+</head>
+<body>
+    <header>
+        <h2>Track what you eat🍭🍫🥞</h2>
+        <nav>
+            <ul>
+                <li><a href="journal.html">Main</a></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="summary.html">Summary</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div>
+            <form id="sweetForm">
+                <input type="text" placeholder="Sweet" id="sweetName" required>
+                <input type="number" placeholder="Quantity" id="sweetQty" min="1" required>
+                <input type="datetime-local" id="sweetDate" required>
+                <button type="submit">Save</button>
+            </form>
+        </div>
+        <div>
+            <p id="tips">Example</p>
+        </div>
+        <div>
+            <table id="candyTable">
+                <thead>
+                    <tr>
+                        <th>Sun</th>
+                        <th>Mon</th>
+                        <th>Tue</th>
+                        <th>Wed</th>
+                        <th>Thu</th>
+                        <th>Fri</th>
+                        <th>Sat</th>
+                    </tr>
+                </thead>
+                <tbody id="calendarBody"></tbody>
+            </table>
+        </div>
+
+        <div id="modalOverlay" class="modal-overlay"></div>
+        
+        <div id="dayModal" class="day-modal">
+            <div class="modal-header">
+                <h3 id="modalDate">Day</h3>
+                <button class="modal-close" id="closeModal">x</button>
+            </div>
+            <div id="modalContent" class="modal-content"></div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; Nurdana 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

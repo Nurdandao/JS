@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizmin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<header>
+        <nav>
+            <ul>
+                <li><a href="index.html" id="logo">QUIZMIN</a></li>
+                <div id="navButton" class="logout">
+                    <a href="logout.html"><img src="img/pfp.png" alt="Profile picture" width="30"></a>
+                    <a href="notification.html"><img src="img/notific.png" alt="Notification" width="30"></a>
+                </div>
+                <div id="navButton">
+                    <li><a href="signUp.html" id="signUp">Sign up</a></li>
+                </div>
+            </ul>
+        </nav>
+</header>
+<body>
+    <section id="signInForm">
+        <form action="signIn.html" method="POST">
+            <p>Sign In</p>
+            <label for="email">Nickname or email:</label>
+            <input type="email" id="email" name="email">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <button type="submit" id="submitBtn">Sign In</button>
+            <p id="or">or</p>
+            <button type="button" class="google" id="signGoogle">
+                <img src="img/google.png" alt="Google Icon" width="20">Sign in with Google
+            </button>
+            <button type="button" class="github" id="signGithub">
+                <img src="img/github.png" alt="Github Icon" width="20">Sign in with Github
+            </button>
+        </form>
+    </section>
+</body>
+
+    <script>
+        let signbySubmit = document.getElementById("submitBtn");
+        let signGoogle = document.getElementById("signGoogle");
+        let signGithub = document.getElementById("signGithub");
+        let logout = document.getElementById("logout");
+        logout.style.display = "none";
+
+        logout.onclick = function(event){
+            event.preventDefault();
+            alert("Logout functionality is not implemented yet.");
+        }
+
+        signGoogle.onclick = function(event){
+            event.preventDefault();
+            alert("Google sign-in functionality is not implemented yet.");
+            signGoogle.innerHTML = "<img src='google.png' alt='Google Icon' width='20'>Signing in with Google...";
+            setTimeout(function(){
+                signGoogle.innerHTML = "<img src='google.png' alt='Google Icon' width='20'>Sign in with Google";
+            }, 2000);
+        }
+        signGithub.onclick = function(event){
+            event.preventDefault();
+            alert("Github sign-in functionality is not implemented yet.");
+            signGithub.innerHTML = "<img src='github.png' alt='Github Icon' width='20'>Signing in with Github...";
+            setTimeout(function(){
+                signGithub.innerHTML = "<img src='github.png' alt='Github Icon' width='20'>Sign in with Github";
+            }, 2000);
+        }
+        
+
+        signbySubmit.onclick = function(event){
+            event.preventDefault();
+            alert("Sign in functionality is not implemented yet.");
+            signbySubmit.innerHTML = "Signing in...";
+            setTimeout(function(){
+                signbySubmit.innerHTML = "Sign In";
+            }, 2000);
+        }
+    </script>
+</html>

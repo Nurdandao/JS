@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizmin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<header>
+        <nav>
+            <ul>
+                <li><a href="index.html" id="logo">QUIZMIN</a></li>
+                <div id="navButton">
+                    <li><a href="signIn.html" id="signIn">Sign in</a></li>
+                    <li><a href="signUp.html" id="signUp">Sign up</a></li>
+                </div>
+            </ul>
+        </nav>
+</header>
+<body>
+    <section id="signUpForm">
+        <form>
+            <p>Sign Up</p>
+            <label for="email">Email address:</label>
+            <input type="text" id="email" name="email" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <div id="passwordInfo">
+            <p>I have read and agree to the <a href="policy.html" id="policyL">Privacy Policy</a></p>
+            </div>
+            <button type="submit" class="sendMessage">Send message</button>
+            <p id="showMessage"></p>
+        </form>
+    </section>
+</body>
+
+    <script>
+        let message = document.getElementById("showMessage");
+
+        document.querySelector(".sendMessage").onclick = function(event){
+            event.preventDefault();
+            message.innerHTML = `Thank you for signing up!<br>Please check your email<br> to verify your account.`;
+            message.style.fontSize = "12px";
+            message.style.color = "white";
+            message.style.textAlign = "center";
+            message.style.backgroundColor = "#cdb4db";
+            message.style.borderRadius = "10px";
+            message.style.wordBreak = "break-word";
+        }
+    </script>
+</html>

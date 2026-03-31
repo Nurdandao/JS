@@ -1,0 +1,418 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: linear-gradient(135deg, #ffeef8 0%, #fff5e6 50%, #e6f3ff 100%);
+  background-attachment: fixed;
+  font-family: 'Roboto', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header{
+  background: linear-gradient(135deg, #ffb6d9 0%, #ffc0e0 100%);
+  padding: 20px 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(255, 182, 217, 0.3);
+  border-bottom: 3px solid #ff99cc;
+}
+header h2{
+  text-align: center;
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+nav ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+nav li{
+  display: inline-block;
+}
+nav a{
+  text-decoration: none;
+  color: white;
+  padding: 8px 16px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size: 14px;
+  border: 2px solid transparent;
+}
+nav a:hover{
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #ff66b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+main{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px 15px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+#sweetForm{
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 182, 217, 0.2);
+  border: 2px solid #ffe0f0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+form input{
+  flex: 1;
+  min-width: 140px;
+  padding: 12px 14px;
+  font-family: 'Roboto', Arial;
+  border: 2px solid #ffc0e0;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+form button{
+  padding: 12px 24px;
+  background: radial-gradient(circle, #ff99cc, #ff66b3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(255, 102, 179, 0.3);
+}
+#tips{
+  padding: 15px 20px;
+  border: 5px solid #ffeda6;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(255, 204, 0, 0.15);
+  font-size: 14px;
+}
+#candyTable{
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+th{
+  padding: 8px 12px;
+  color: white;
+  font-weight: 600;
+  border: none;
+  background: linear-gradient(90deg, #ffb6d9, #ffc0e0);
+}
+td{
+  border: 1px solid #ffe0f0;
+  padding: 10px 8px;
+  min-height: 60px;
+  transition: all 0.3s ease;
+  background-color: #f5e6f0;
+}
+td.candy-day{
+  background: linear-gradient(180deg, #ffe0f0, #ffcceb);
+  font-weight: 600;
+}
+td.candy-day.has-entries{
+  background: linear-gradient(180deg, #ff66b3, #ff99cc);
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 102, 179, 0.4) inset;
+}
+td.candy-day:hover{
+  background: linear-gradient(180deg, #ffb6d9, #ff99cc);
+  box-shadow: 0 4px 15px rgba(255, 102, 179, 0.3) inset;
+}
+td.candy-day.has-entries:hover{
+  background: linear-gradient(180deg, #ff4499, #ff7799);
+}
+.day-number{
+  display: block;
+  margin-bottom: 5px;
+}
+.day-modal{
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+  z-index: 1;
+  max-width: 500px;
+  width: 80%;
+  max-height: 250px;
+  border: 3px solid #ff99cc;
+}
+.day-modal.active{
+  display: block;
+}
+.modal-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #ffb6d9, #ffc0e0);
+  border-bottom: 2px solid #ff99cc;
+  border-radius: 17px 17px 0 0;
+  color: white;
+}
+.modal-header h4{
+  font-size: 16px;
+  margin: 0;
+}
+.modal-close{
+  background: none;
+  border: none;
+  color: white;
+  font-size: 32px;
+}
+.modal-content{
+  padding: 20px;
+}
+.modal-entry{
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 4px solid #ff66b3;
+  box-shadow: 0 2px 8px rgba(255, 102, 179, 0.1);
+  transition: all 0.3s ease;
+}
+.modal-entry:hover{
+  box-shadow: 0 4px 12px rgba(255, 102, 179, 0.2);
+  transform: translateX(5px);
+}
+.entry-name{
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.entry-qty{
+  display: inline-block;
+  background-color: #ffe0f0;
+  color: #ff66b3;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+.entry-time{
+  display: block;
+  font-size: 12px;
+  margin-top: 8px;
+}
+.entry-delete{
+  background-color: #ffccdd;
+  border: none;
+  color: #ff3366;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.entry-delete:hover{
+  background-color: #ff99cc;
+  color: white;
+}
+.modal-empty{
+  text-align: center;
+  padding: 30px;
+}
+.intro{
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+  border:#ff66b3 2px solid;
+  box-shadow: 0 8px 25px rgba(255, 102, 179, 0.2);
+  font-size: 14px;
+}
+#journalForm{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 182, 217, 0.2);
+  border: 2px solid #ffe0f0;
+}
+#journalEntry{
+  width: 100%;
+  height: 100px;
+  margin: auto;
+  border:#ff99cc 2px solid;
+  border-radius: 10px;
+}
+#moodSelect{
+  padding-right: 30px;
+  border:#ff99cc 2px solid;
+  border-radius: 10px;
+  margin: 0 10px 10px 0;
+}
+footer{
+  background: linear-gradient(135deg, #ffb6d9, #ffc0e0);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-weight: 500;
+  border-top: 3px solid #ff99cc;
+  margin-top: auto;
+  font-size: 12px;
+}
+.weekSum{
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(255, 58, 153, 0.233);
+}
+.top-treats{
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(255, 58, 153, 0.233);
+}
+.journal-delete {
+  background-color: #ffccdd;
+  border: none;
+  color: #ff3366;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all 0.2s ease;
+  margin-top: 10px;
+}
+.journal-delete:hover {
+  background-color: #ff99cc;
+  color: white;
+}
+.journal-delete:active {
+  transform: scale(0.95);
+}
+.journal-entry {
+  padding: 15px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 250, 252, 0.95));
+  border-radius: 12px;
+  border-left: 4px solid #ff66b3;
+  box-shadow: 0 2px 8px rgba(255, 102, 179, 0.1);
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+}
+.journal-entry:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(255, 102, 179, 0.2);
+}
+.journal-entry p {
+  margin-bottom: 10px;
+  color: #333;
+}
+.journal-entry p:first-child {
+  color: #ff66b3;
+  font-size: 12px;
+  font-weight: 600;
+}
+.journal-entry p:last-child {
+  margin-bottom: 8px;
+}
+@media (max-width: 640px) {
+  #sweetForm{
+    padding: 15px;
+    flex-direction: column;
+  }
+  form input, form button{
+    width: 100%;
+  }
+  .day-modal{
+    max-width: 95%;
+    width: 95%;
+  }
+  td{
+    min-height: 50px;
+    padding: 8px 5px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  td{
+    min-height: 45px;
+    padding: 6px 3px;
+    font-size: 10px;
+  }
+}
+@media (max-width: 1920px) {
+  #journalForm {
+    padding: 20px;
+    gap: 15px;
+  }
+  #journalEntry {
+    min-height: 120px;
+    padding: 12px;
+    font-size: 14px;
+  }
+  #moodSelect {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 640px) {
+  #journalForm {
+    padding: 15px;
+    gap: 10px;
+  }
+  #journalEntry {
+    min-height: 80px;
+    padding: 8px;
+    font-size: 14px;
+  }
+  #moodSelect {
+    padding: 8px 10px;
+    padding-right: 30px;
+    font-size: 14px;
+  }
+  #journalForm button {
+    padding: 10px 16px;
+    font-size: 14px;
+}
+}
+@media (max-width: 480px) {
+  #journalForm {
+    padding: 15px;
+    gap: 10px;
+  }
+  #journalEntry {
+    min-height: 100px;
+    padding: 10px;
+    font-size: 12px;
+  }
+  #moodSelect {
+    padding: 8px 10px;
+    padding-right: 30px;
+    font-size: 12px;
+  }
+  #journalForm button {
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+  .journal-entry {
+    padding: 12px;
+    border-left-width: 4px;
+  }
+  main h4 {
+    font-size: 14px;
+  }
+}

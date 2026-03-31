@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizmin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<header>
+        <nav>
+            <ul>
+                <li><a href="index.html" id="logo">QUIZMIN</a></li>
+                <div id="navButton">
+                    <li><a href="signIn.html" id="signIn">Sign in</a></li>
+                    <li><a href="signUp.html" id="signUp">Sign up</a></li>
+                </div>
+            </ul>
+        </nav>
+</header>
+<body>
+    <div class="dropdown">
+        <button id="filterQuizz">Filter</button>
+        <select class="dropdown-content" id="quizFilter">
+            <option value="all">All Quizzes</option>
+            <option value="worldCapitals">World Capitals</option>
+            <option value="webDevelopment">Web Development</option>
+            <option value="introToPython">Intro to Python</option>
+            <option value="musicGenresHistory">Music Genres & History</option>
+            <option value="filmTvTrivia">Film & TV Trivia</option>
+            <option value="famousArtists">Famous Art & Artists</option>
+            <option value="excelBasics">Excel Basics</option>
+            <option value="digitalSafetyPrivacy">Digital Safety & Privacy</option>
+            <option value="genshinImpact">Genshin Impact</option>
+            <option value="timeManagementProductivity">Time Management & Productivity</option>
+            <option value="animeTrivia">Anime Trivia</option>
+            <option value="videoGameLegends">Video Game Legends</option>
+            <option value="mathChallenges">Math Challenges</option>
+            <option value="scienceFacts">Science Facts</option>
+            <option value="historyTimeline">History Timeline</option>
+            <option value="literatureClassics">Literature Classics</option>
+        </select>
+    </div>
+    <section id="quizzes">
+        <div id="quizCard" data-topic="worldCapitals">
+            <a href="worldCapitals.html" id="worldCapitalsLink">World Capitals</a>
+            <p>Test your knowledge of countries, cities, and landmarks.</p>
+        </div>
+        <div id="quizCard" data-topic="webDevelopment">
+            <a href="webDevelopment.html" id="webDevelopmentLink">Web Development</a>
+            <p>HTML, CSS, and JavaScript fundamentals.</p>
+        </div>
+        <div id="quizCard" data-topic="introToPython">
+            <a href="introToPython.html" id="introToPythonLink">Intro to Python</a>
+            <p>Beginner-friendly coding logic and syntax.</p>
+        </div>
+        <div id="quizCard" data-topic="musicGenresHistory">
+            <a href="musicGenresHistory.html" id="musicGenresHistoryLink">Music Genres & History</a>
+            <p>Explore styles, instruments, and iconic musicians.</p>
+        </div>
+        <div id="quizCard" data-topic="filmTvTrivia">
+            <a href="filmTvTrivia.html" id="filmTvTriviaLink">Film & TV Trivia</a>
+            <p>Popular movies, actors, and behind-the-scenes facts.</p>
+        </div>
+        <div id="quizCard" data-topic="famousArtists">
+            <a href="famousArtists.html" id="famousArtistsLink">Famous Art & Artists</a>
+            <p>From Van Gogh to Yayoi Kusama.</p>
+        </div>
+        <div id="quizCard" data-topic="excelBasics">
+            <a href="excelBasics.html" id="excelBasicsLink">Excel Basics</a>
+            <p>Formulas, formatting, and spreadsheet logic.</p>
+        </div>
+        <div id="quizCard" data-topic="digitalSafetyPrivacy">
+            <a href="digitalSafetyPrivacy.html" id="digitalSafetyPrivacyLink">Digital Safety & Privacy</a>
+            <p>Online habits, scams, and secure practices.</p>
+        </div>
+        <div id="quizCard" data-topic="genshinImpact">
+            <a href="genshinImpact.html" id="genshinImpactLink">Genshin Impact</a>
+            <p>Characters, lore, and gameplay mechanics.</p>
+        </div>
+        <div id="quizCard" data-topic="timeManagementProductivity">
+            <a href="timeManagementProductivity.html" id="timeManagementProductivityLink">Time Management & Productivity</a>
+            <p>Strategies, tools, and habits for staying organized.</p>
+        </div>
+        <div id="quizCard" data-topic="animeTrivia">
+            <a href="animeTrivia.html" id="animeTriviaLink">Anime Trivia</a>
+            <p>Characters, story arcs, and iconic scenes from popular series.</p>
+        </div>
+        <div id="quizCard" data-topic="videoGameLegends">
+            <a href="videoGameLegends.html" id="videoGameLegendsLink">Video Game Legends</a>
+            <p>Test your knowledge of classic titles, consoles, and game mechanics.</p>
+        </div>
+        <div id="quizCard" data-topic="mathChallenges">
+            <a href="mathChallenges.html" id="mathChallengesLink">Math Challenges</a>
+            <p>Equations, logic puzzles, and number theory for all levels.</p>
+        </div>
+        <div id="quizCard" data-topic="scienceFacts">
+            <a href="scienceFacts.html" id="scienceFactsLink">Science Facts</a>
+            <p>Biology, physics, chemistry, and space exploration basics.</p>
+        </div>
+        <div id="quizCard" data-topic="historyTimeline">
+            <a href="historyTimeline.html" id="historyTimelineLink">History Timeline</a>
+            <p>Major events, leaders, and turning points across centuries.</p>
+        </div>
+        <div id="quizCard" data-topic="literatureClassics">
+            <a href="literatureClassics.html" id="literatureClassicsLink">Literature Classics</a>
+            <p>Authors, novels, and famous quotes from timeless works.</p>
+        </div>
+    </section>
+</body>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const quizFilter = document.getElementById('quizFilter');
+            const quizCards = document.querySelectorAll('#quizCard');
+
+            quizFilter.addEventListener('change', function() {
+                const selectedTopic = quizFilter.value;
+
+                quizCards.forEach(card => {
+                    const topic = card.dataset.topic;
+                    if (selectedTopic === 'all' || topic === selectedTopic) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</html>

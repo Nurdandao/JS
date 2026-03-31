@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizmin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<header>
+        <nav>
+            <ul>
+                <li><a href="index.html" id="logo">QUIZMIN</a></li>
+                <div id="navButton">
+                    <a href="logout.html"><img src="pfp.png" alt="Profile picture" width="30"></a>
+                    <a href="notification.html"><img src="notific.png" alt="Notification" width="30"></a>
+                </div>
+            </ul>
+        </nav>
+</header>
+<body>
+    <section id="logOutForm">
+        <form action="  " method="POST">
+            <p><img src="pfp.png" alt="Profile picture" width="30"></p>
+            <label for="text">First name:</label>
+            <input type="text" id="firstname" name="firstname">
+            <label for="text">Last name:</label>
+            <input type="text" id="lastname" name="lastname">
+            <p>Approve email</p>
+            <button type="submit" id="submitBtn">Save changes</button>
+            <p id="logout">Logout</p>
+        </form>
+    </section>
+</body>
+
+</html>
